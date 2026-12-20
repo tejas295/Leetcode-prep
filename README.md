@@ -204,8 +204,18 @@
 |  |
 | ------- |
 | [0222-count-complete-tree-nodes](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0222-count-complete-tree-nodes) |
+| [2415-reverse-odd-levels-of-binary-tree](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/2415-reverse-odd-levels-of-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
 | [0222-count-complete-tree-nodes](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0222-count-complete-tree-nodes) |
+| [2415-reverse-odd-levels-of-binary-tree](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/2415-reverse-odd-levels-of-binary-tree) |
+## Depth-First Search
+|  |
+| ------- |
+| [2415-reverse-odd-levels-of-binary-tree](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/2415-reverse-odd-levels-of-binary-tree) |
+## Breadth-First Search
+|  |
+| ------- |
+| [2415-reverse-odd-levels-of-binary-tree](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/2415-reverse-odd-levels-of-binary-tree) |
 <!---LeetCode Topics End-->
