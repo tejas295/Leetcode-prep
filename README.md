@@ -33,6 +33,7 @@
 | [0977-squares-of-a-sorted-array](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0977-squares-of-a-sorted-array) |
 | [1929-concatenation-of-array](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/1929-concatenation-of-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/2104-sum-of-subarray-ranges) |
 | [2280-minimum-lines-to-represent-a-line-chart](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/2280-minimum-lines-to-represent-a-line-chart) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -128,6 +129,7 @@
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0032-longest-valid-parentheses) |
 | [0682-baseball-game](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0682-baseball-game) |
+| [2104-sum-of-subarray-ranges](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/2104-sum-of-subarray-ranges) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -218,4 +220,8 @@
 |  |
 | ------- |
 | [2415-reverse-odd-levels-of-binary-tree](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/2415-reverse-odd-levels-of-binary-tree) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
