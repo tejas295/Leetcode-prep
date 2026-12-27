@@ -31,6 +31,7 @@
 | [0274-h-index](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0274-h-index) |
 | [0275-h-index-ii](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0275-h-index-ii) |
 | [0283-move-zeroes](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0283-move-zeroes) |
+| [0485-max-consecutive-ones](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0485-max-consecutive-ones) |
 | [0682-baseball-game](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0682-baseball-game) |
 | [0977-squares-of-a-sorted-array](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0977-squares-of-a-sorted-array) |
 | [1480-running-sum-of-1d-array](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/1480-running-sum-of-1d-array) |
