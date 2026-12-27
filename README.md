@@ -25,6 +25,7 @@
 | [0162-find-peak-element](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0169-majority-element) |
+| [0189-rotate-array](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0189-rotate-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0268-missing-number) |
@@ -58,6 +59,7 @@
 | [0031-next-permutation](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0031-next-permutation) |
 | [0088-merge-sorted-array](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0088-merge-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0189-rotate-array](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0344-reverse-string) |
 | [0977-squares-of-a-sorted-array](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0977-squares-of-a-sorted-array) |
@@ -181,6 +183,7 @@
 | [0066-plus-one](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0069-sqrtx) |
+| [0189-rotate-array](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0268-missing-number) |
 | [2235-add-two-integers](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/2235-add-two-integers) |
 | [2280-minimum-lines-to-represent-a-line-chart](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/2280-minimum-lines-to-represent-a-line-chart) |
