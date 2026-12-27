@@ -33,6 +33,7 @@
 | [0283-move-zeroes](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0283-move-zeroes) |
 | [0682-baseball-game](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0682-baseball-game) |
 | [0977-squares-of-a-sorted-array](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0977-squares-of-a-sorted-array) |
+| [1920-build-array-from-permutation](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/1929-concatenation-of-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/2104-sum-of-subarray-ranges) |
@@ -157,6 +158,7 @@
 | ------- |
 | [0067-add-binary](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0067-add-binary) |
 | [0682-baseball-game](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0682-baseball-game) |
+| [1920-build-array-from-permutation](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/1929-concatenation-of-array) |
 ## Hash Table
 |  |
