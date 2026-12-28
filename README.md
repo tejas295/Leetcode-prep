@@ -42,6 +42,7 @@
 | [0724-find-pivot-index](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0724-find-pivot-index) |
 | [0977-squares-of-a-sorted-array](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0977-squares-of-a-sorted-array) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
+| [1431-kids-with-the-greatest-number-of-candies](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1470-shuffle-the-array](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/1672-richest-customer-wealth) |
