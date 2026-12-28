@@ -21,6 +21,7 @@
 | [0036-valid-sudoku](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0036-valid-sudoku) |
 | [0066-plus-one](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0088-merge-sorted-array) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0136-single-number) |
 | [0162-find-peak-element](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -137,6 +138,7 @@
 |  |
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0032-longest-valid-parentheses) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0121-best-time-to-buy-and-sell-stock) |
 ## Stack
 |  |
 | ------- |
