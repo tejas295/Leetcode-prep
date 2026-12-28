@@ -19,6 +19,7 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0036-valid-sudoku](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0036-valid-sudoku) |
+| [0053-maximum-subarray](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0088-merge-sorted-array) |
@@ -134,6 +135,7 @@
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0004-median-of-two-sorted-arrays) |
+| [0053-maximum-subarray](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0169-majority-element) |
 ## Enumeration
 |  |
@@ -147,6 +149,7 @@
 |  |
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0032-longest-valid-parentheses) |
+| [0053-maximum-subarray](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 ## Stack
