@@ -20,6 +20,7 @@
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0036-valid-sudoku](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0036-valid-sudoku) |
 | [0066-plus-one](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0066-plus-one) |
+| [0075-sort-colors](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
@@ -62,6 +63,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0031-next-permutation) |
+| [0075-sort-colors](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0088-merge-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0189-rotate-array) |
@@ -109,6 +111,7 @@
 | [0015-3sum](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0018-4sum) |
+| [0075-sort-colors](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0217-contains-duplicate) |
@@ -248,4 +251,12 @@
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/2104-sum-of-subarray-ranges) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
