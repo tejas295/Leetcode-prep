@@ -40,6 +40,7 @@
 | [0485-max-consecutive-ones](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0485-max-consecutive-ones) |
 | [0682-baseball-game](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0682-baseball-game) |
 | [0724-find-pivot-index](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0724-find-pivot-index) |
+| [0867-transpose-matrix](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0867-transpose-matrix) |
 | [0977-squares-of-a-sorted-array](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0977-squares-of-a-sorted-array) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/1431-kids-with-the-greatest-number-of-candies) |
@@ -186,6 +187,7 @@
 | ------- |
 | [0067-add-binary](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0067-add-binary) |
 | [0682-baseball-game](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0682-baseball-game) |
+| [0867-transpose-matrix](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0867-transpose-matrix) |
 | [1920-build-array-from-permutation](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/1929-concatenation-of-array) |
 ## Hash Table
@@ -201,6 +203,7 @@
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0036-valid-sudoku) |
+| [0867-transpose-matrix](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0867-transpose-matrix) |
 | [1672-richest-customer-wealth](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/1672-richest-customer-wealth) |
 ## Math
 |  |
