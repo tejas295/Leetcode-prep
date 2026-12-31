@@ -19,6 +19,7 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0036-valid-sudoku](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0036-valid-sudoku) |
+| [0048-rotate-image](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0054-spiral-matrix) |
 | [0066-plus-one](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0066-plus-one) |
@@ -209,12 +210,14 @@
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0036-valid-sudoku) |
+| [0048-rotate-image](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0054-spiral-matrix) |
 | [0867-transpose-matrix](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0867-transpose-matrix) |
 | [1672-richest-customer-wealth](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/1672-richest-customer-wealth) |
 ## Math
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0069-sqrtx) |
