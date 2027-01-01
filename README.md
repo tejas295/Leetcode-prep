@@ -30,6 +30,7 @@
 | [0088-merge-sorted-array](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0135-candy](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0135-candy) |
 | [0136-single-number](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0136-single-number) |
 | [0162-find-peak-element](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -145,6 +146,7 @@
 | ------- |
 | [0011-container-with-most-water](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0011-container-with-most-water) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0135-candy](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0135-candy) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Divide and Conquer
 |  |
