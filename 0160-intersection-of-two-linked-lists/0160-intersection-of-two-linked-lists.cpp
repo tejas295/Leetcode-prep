@@ -15,11 +15,11 @@ public:
 
         while(pa!=pb){
             if(pa==NULL){
-                pa=headA;
+                pa=headB;
             }
             else pa=pa->next;
             if(pb==NULL){
-                pb=headB;
+                pb=headA;
             }
             else pb=pb->next;
         }
