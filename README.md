@@ -82,6 +82,7 @@
 | [0160-intersection-of-two-linked-lists](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0160-intersection-of-two-linked-lists) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0189-rotate-array) |
+| [0234-palindrome-linked-list](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0344-reverse-string) |
 | [0876-middle-of-the-linked-list](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0876-middle-of-the-linked-list) |
@@ -175,6 +176,7 @@
 |  |
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0032-longest-valid-parentheses) |
+| [0234-palindrome-linked-list](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0234-palindrome-linked-list) |
 | [0682-baseball-game](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0682-baseball-game) |
 | [2104-sum-of-subarray-ranges](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/2104-sum-of-subarray-ranges) |
 ## Bracket Sequences
@@ -194,12 +196,14 @@
 | [0083-remove-duplicates-from-sorted-list](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0160-intersection-of-two-linked-lists) |
 | [0206-reverse-linked-list](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0206-reverse-linked-list) |
+| [0234-palindrome-linked-list](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0234-palindrome-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0876-middle-of-the-linked-list) |
 ## Recursion
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0021-merge-two-sorted-lists) |
 | [0206-reverse-linked-list](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0206-reverse-linked-list) |
+| [0234-palindrome-linked-list](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0234-palindrome-linked-list) |
 ## Simulation
 |  |
 | ------- |
