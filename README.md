@@ -97,6 +97,7 @@
 | [0222-count-complete-tree-nodes](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0222-count-complete-tree-nodes) |
 | [0268-missing-number](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0268-missing-number) |
 | [0275-h-index-ii](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0275-h-index-ii) |
+| [0278-first-bad-version](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0278-first-bad-version) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 ## Sliding Window
@@ -295,4 +296,8 @@
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/1791-find-center-of-star-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/tjain0202-dot/Leetcode-prep/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
